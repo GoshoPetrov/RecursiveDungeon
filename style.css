@@ -1,0 +1,67 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #1b1b1f;
+    font-family: monospace;
+}
+
+main {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+
+#generate {
+    padding: 10px 20px;
+    font-family: inherit;
+    font-size: 15px;
+    color: #fff;
+    background: #4a4a55;
+    border: 1px solid #666;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#generate:hover {
+    background: #5a5a66;
+}
+
+#map {
+    display: grid;
+    gap: 1px;
+    padding: 8px;
+    background: #2a2a30;
+    border-radius: 6px;
+}
+
+#map:empty {
+    display: none;
+}
+
+.cell {
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    background: #3a3a42;
+    color: #ddd;
+}
+
+.cell.wall {
+    background: #111;
+}
+
+.cell.start {
+    background: #2e7d32;
+    color: #fff;
+}
+
+.cell.exit {
+    background: #b71c1c;
+    color: #fff;
+}
