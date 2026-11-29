@@ -65,3 +65,29 @@ main {
     background: #b71c1c;
     color: #fff;
 }
+
+.cell.door {
+    background: #795548;
+    color: #fff;
+}
+
+.cell.key {
+    background: #f9a825;
+    color: #000;
+}
+
+.cell.path {
+    background: #2196f3;
+    color: #fff;
+}
+
+#keys {
+    font-size: 15px;
+    color: #f9a825;
+    letter-spacing: 1px;
+}
+
+.cell.searched {
+    background: #1f3b57;
+    color: #8fb8dd;
+}
